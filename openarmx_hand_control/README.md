@@ -165,20 +165,6 @@ sudo usermod -aG dialout $USER
 - If HIGVR topics update but O6 commands do not, check that `openarmx_hands_bridge` is running with the matching `hand` option.
 - If O6 command topics update but the hands do not move, check the O6 driver, CAN interfaces, CAN IDs, and bringup mode.
 
-## License
-
-This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
-
-Copyright (c) 2026 Chengdu Changshu Robot Co., Ltd.
-
-For details, see [LICENSE](LICENSE) or visit: http://creativecommons.org/licenses/by-nc-sa/4.0/
-
-## Author
-
-- **OpenArmX Team**
-- Company: Chengdu Changshu Robot Co., Ltd.
-- Website: https://openarmx.com/
-
 ## Version
 
 **Current Version**: 0.1.0

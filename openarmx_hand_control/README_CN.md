@@ -165,20 +165,6 @@ sudo usermod -aG dialout $USER
 - HIGVR 话题更新但 O6 命令不更新时，检查 `openarmx_hands_bridge` 是否以匹配的 `hand` 参数运行。
 - O6 命令话题更新但灵巧手不运动时，检查 O6 驱动、CAN 接口、CAN ID 和 bringup 模式。
 
-## 许可证
-
-本作品采用知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）。
-
-版权所有 (c) 2026 成都长数机器人有限公司（Chengdu Changshu Robot Co., Ltd.）
-
-详情请参阅 [LICENSE](LICENSE) 或访问：http://creativecommons.org/licenses/by-nc-sa/4.0/
-
-## 作者
-
-- **OpenArmX 团队**
-- 公司：成都长数机器人有限公司
-- 网站：https://openarmx.com/
-
 ## 版本
 
 **当前版本**：0.1.0
