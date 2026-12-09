@@ -163,20 +163,6 @@ python3 openarmx_hands_interface/check_motor_status.py \
 - 使用 `ip -details link show type can` 检查接口状态和波特率。
 - 如果整机检查无法导入 `openarmx_arm_driver`，请安装 `openarmx_motor_manager` 使用的对应依赖。
 
-## 许可证
-
-本作品采用知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）。
-
-版权所有 (c) 2026 成都长数机器人有限公司（Chengdu Changshu Robot Co., Ltd.）
-
-详情请参阅 [LICENSE](../LICENSE) 或访问：http://creativecommons.org/licenses/by-nc-sa/4.0/
-
-## 作者
-
-- **OpenArmX 团队**
-- 公司：成都长数机器人有限公司
-- 网站：https://openarmx.com/
-
 ## 版本
 
 **当前版本**：0.1.0

@@ -112,20 +112,6 @@ python3 openarmx_hands_interface/check_motor_status.py \
   --right-hand-can can2 --left-hand-can can3
 ```
 
-## License
-
-This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
-
-Copyright (c) 2026 Chengdu Changshu Robot Co., Ltd.
-
-For details, see [LICENSE](LICENSE) or visit: http://creativecommons.org/licenses/by-nc-sa/4.0/
-
-## Author
-
-- **OpenArmX Team**
-- Company: Chengdu Changshu Robot Co., Ltd.
-- Website: https://openarmx.com/
-
 ## Version
 
 **Current Version**: 0.0.0
@@ -137,13 +123,10 @@ This package is part of the OpenArmX robotics ecosystem, developed for research 
 ---
 
 ## 📞 Contact Us
-
-### Chengdu Changshu Robotics Co., Ltd.
-
-| Contact | Details |
-|---------|---------|
-| 📧 Email | openarmrobot@gmail.com |
-| 📱 Phone/WeChat | +86-17746530375 |
-| 🌐 Website | <https://openarmx.com/> |
-| 📍 Address | Huacheng Machinery Factory, No.11 Xinye 8th Street, West Area, TEDA |
-| 👤 Contact Person | Mr. Wang |
+### FOXTECH
+| Contact | Information |
+|---------|------|
+| 📧 Email | 844219958@qq.com |
+| 📱 Phone / WeChat | +86‑15222800625 |
+| 📍 Address | Huayuan Science Park, National Independent Innovation Demonstration Zone, Xiqing District, Tianjin, China |
+| 👤 Contact Person | Mr. Zhang |

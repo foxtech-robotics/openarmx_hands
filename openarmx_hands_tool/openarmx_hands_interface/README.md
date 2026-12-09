@@ -163,20 +163,6 @@ The final summary reports arm motor responses out of `14` and O6 hand responses 
 - Use `ip -details link show type can` to inspect interface state and bitrate.
 - If the complete checker cannot import `openarmx_arm_driver`, install the dependency used by `openarmx_motor_manager`.
 
-## License
-
-This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
-
-Copyright (c) 2026 Chengdu Changshu Robot Co., Ltd.
-
-For details, see [LICENSE](../LICENSE) or visit: http://creativecommons.org/licenses/by-nc-sa/4.0/
-
-## Author
-
-- **OpenArmX Team**
-- Company: Chengdu Changshu Robot Co., Ltd.
-- Website: https://openarmx.com/
-
 ## Version
 
 **Current Version**: 0.1.0
